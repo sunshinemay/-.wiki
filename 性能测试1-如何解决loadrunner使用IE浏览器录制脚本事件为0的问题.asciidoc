@@ -1,0 +1,8 @@
+1.ie浏览器去掉启用第三方浏览器扩展，路径。 ie浏览器-工具-internet选项-高级，在列表中找到“启用第三方浏览器扩展” 把钩去掉 。
+2.启动loadrunner11，按键盘F4，在browser Emulation点击change，在弹出的提示框中Browser version 选择8.0，platform选择windows7。
+3.启动loadrunner11，按键盘ctrl+F7在弹出的提示框中选择最后一项Correlation，将Enable correlation during recording 下面的勾全去掉，有需要的再勾。
+4.退出杀毒软件（金山啊360啊电脑管家啊什么的都退了）。
+5.如果使用迅雷，就退出迅雷软件。
+6.然后就是，计算机——属性——高级系统设置——性能里的设置——数据执行保护——选择“为除下列选定程序之外的所有程序和服务启用”——添加IE浏览器（（正常路径为C:\Program Files\Internet Explorer\iexplore.exe））——应用——确定。
+7.lr本身的稳定性，再加上在系统中安装软件时有可能会将其注册表修改掉，尤其是安装dotnet2005的时候，导致lr录制脚本时不能弹出IE页面（还有可能就是IE的版本不对，如果IE11可能就弹不出来，所以也要看好IE版本）。其实单就这个问题来看，主要是LR的注册信息被修改，无法找到IE路径。如何重新注册LR呢？关闭loadrunner和IE，在lr的安装目录（例如D:\Program Files\Mercury\LoadRunner\bin）下，单击register_vugen.bat文件，然后重启loadrunner，尝试录制。
+8.最后就是需要将IE设置为默认浏览器，不然也有可能不能弹出。
